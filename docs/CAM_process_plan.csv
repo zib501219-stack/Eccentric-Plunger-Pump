@@ -1,0 +1,9 @@
+op,part,setup,machine,tool,inspection
+10,eccentric shaft,between centres,CNC lathe,CNMG roughing insert,datum runout
+20,eccentric shaft,journal finish,CNC grinder,CBN wheel,journal diameter/runout
+30,crankcase,bottom datum,3-axis machining centre,face mill,flatness
+40,crankcase,bearing line bore,horizontal boring mill,boring bar,coaxiality
+50,cylinder liner,OD/ID,CNC lathe,boring bar,wall thickness
+60,cylinder liner,finish ID,honing machine,honing stones,bore/roundness
+70,plunger,between centres,CNC grinder,grinding wheel,diameter/straightness
+80,cylinder head,port/flange,4-axis machining centre,end mill/reamer,position/profile

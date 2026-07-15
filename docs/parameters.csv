@@ -1,0 +1,17 @@
+parameter,value,unit,status
+plunger_count,3,count,design baseline
+plunger_diameter,40,mm,design baseline
+stroke,36,mm,design baseline
+shaft_speed,220,rpm,design baseline
+design_pressure,16,MPa,design baseline
+volumetric_efficiency,0.85,ratio,assumed
+mechanical_efficiency,0.82,ratio,assumed
+theoretical_flow,29.9,L/min,calculated
+design_flow,25.4,L/min,calculated
+hydraulic_power,6.77,kW,calculated
+selected_motor_power,11,kW,selected baseline
+single_plunger_force,20.1,kN,calculated
+design_rod_load,30.2,kN,calculated
+model_bounding_box,1036x526.4x724,mm,verified
+step_faces,939,count,verified
+step_edges,1203,count,verified

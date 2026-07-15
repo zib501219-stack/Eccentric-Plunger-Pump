@@ -1,0 +1,25 @@
+item,component,qty,material_or_spec,process
+1,skid base,1,Q235B,weld + machine
+2,drive motor,1,11 kW,purchased
+3,flexible coupling,1,torque rated,purchased
+4,coupling guard,1,steel sheet,laser cut/bend
+5,crankcase,1,HT250 or welded steel,cast/weld + machine
+6,top and inspection covers,2,Q235B,machine
+7,eccentric shaft,1,42CrMo,turn + heat treat + grind
+8,eccentric cams,3,42CrMo,grind
+9,main roller bearings,2,heavy duty,purchased
+10,oil seals,2,NBR/FKM,purchased
+11,connecting rods,3,40Cr,forge + machine
+12,crossheads,3,40Cr,machine + harden
+13,plungers,3,40Cr/ceramic coating,grind/polish
+14,cylinder liners,3,alloy steel,harden + hone
+15,packing sets,3,PTFE/composite,purchased
+16,cylinder heads,3,42CrMo,forge + machine
+17,suction valve assemblies,3,stainless steel,purchased/custom
+18,discharge valve assemblies,3,stainless steel,purchased/custom
+19,suction manifold,1,carbon steel,weld + pressure test
+20,discharge manifold,1,alloy steel,weld + pressure test
+21,pulsation dampener,1,pressure vessel,purchased
+22,lubrication module,1,pump/filter/header,purchased/integrated
+23,pressure gauge and isolation valve,1 set,25 MPa class,purchased
+24,fasteners and anchors,1 set,8.8/10.9 grade,purchased
